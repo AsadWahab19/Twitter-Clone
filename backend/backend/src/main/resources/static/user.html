@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Twitter Clone - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Welcome <span id="user-name"></span> </h1>
+        <button onclick="logout()">Logout</button>
+        <br>
+    </br>
+    
+        <h2>Post a Tweet</h2>
+        <textarea id="tweet-content" placeholder="What's happening?"></textarea>
+        <button onclick="postTweet()">Post Tweet</button>
+        <p id="tweet-result"></p>
+
+        <h2>All Tweets</h2>
+        <button onclick="loadTweets()">Load Tweets</button>
+        <ul id="tweets-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
